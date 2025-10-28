@@ -1,7 +1,7 @@
 #world[0]에는 가장 낮은 게층 layer
 #world[1]에는 그 다음 게층 layer
-
-world = [[],[]]
+#world[2]에는 가장 높은 게층 layer
+world = [[],[],[]]
 
 def add_object(o,depth = 0): #더하는 기능
     world[depth].append(o)
